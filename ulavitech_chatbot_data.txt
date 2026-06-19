@@ -1,0 +1,1106 @@
+================================================================
+ULAVITECH – CHATBOT TRAINING DATA
+Source: https://ulavitech.com/
+================================================================
+
+----------------------------------------------------------------
+SECTION 1: COMPANY OVERVIEW
+----------------------------------------------------------------
+
+Company Name: Ulavi Tech (Ulavitech)
+Website: https://ulavitech.com/
+Email: support@ulavitech.com
+Phone: +65 9731 0793
+Address: 156 MacPherson Road, #09-01 PSL Industrial Building, Singapore 348528
+
+Tagline:
+"Building Technology Platforms That Power Mobility, Travel & Learning Businesses"
+
+About Ulavi Tech:
+Ulavi Tech builds scalable digital platforms and integrations for mobility operators, travel companies, educators, and event ecosystems. From booking engines and operational dashboards to APIs and AI-driven automation, their products are designed to simplify complex operations and enable growth. They are trusted by 10,000+ customers worldwide.
+
+----------------------------------------------------------------
+SECTION 2: INDUSTRIES SERVED
+----------------------------------------------------------------
+
+Ulavi Tech powers technology solutions across four key industries:
+
+1. Ground Transportation – Mobility operators, fleet companies, chauffeur services
+2. Travel – Travel agents, OTAs, tour operators, corporate travel planners
+3. EduTech – Training providers, corporates, educational institutions, skill programs
+4. Events – Event ecosystems and special project management
+
+----------------------------------------------------------------
+SECTION 3: WHY CHOOSE ULAVI TECH
+----------------------------------------------------------------
+
+- World-class product development and engineering expertise at optimized costs without sacrificing quality, speed, or reliability.
+- Teams are trained in Structured Quality (SQ) frameworks, with strong Product Leads and Business Analysts ensuring clarity from idea to execution.
+- Full-stack capability: from strategy and UX to development and deployment — complete mobile and web applications under one roof.
+- Product-owner mindset: focused on scalability, performance, and long-term business impact, not just delivery.
+- Accessible and responsive team that acts as an extension of the client's core team.
+- First IT company to offer unlimited change requests without any upfront charges. Changes are requested anytime, and the cost (if applicable) is adjusted in the next AMC — ensuring flexibility, transparency, and zero surprises.
+
+----------------------------------------------------------------
+SECTION 4: CORE PRODUCTS
+----------------------------------------------------------------
+
+Ulavi Tech has five core products:
+
+1. Ulacab
+2. TourEzee (Tourezee)
+3. FleetCRM
+4. SkillsRenew
+5. Special Projects / SPL Events
+
+----------------------------------------------------------------
+PRODUCT 1: ULACAB
+URL: https://ulavitech.com/ulacab/
+----------------------------------------------------------------
+
+Overview:
+Ulacab is a global ground transportation platform that enables travelers and businesses to book reliable airport, city, and hourly transfers across multiple cities with ease. Designed for both individual travelers and businesses, Ulacab focuses on delivering a consistent ground transportation experience with transparent pricing, dependable service, and operational efficiency.
+
+What Ulacab Does:
+Ulacab connects customers with professional drivers and well-maintained vehicles for seamless point-to-point transportation. From airport pickups to local rides and hourly bookings, Ulacab ensures comfort, reliability, and transparent pricing.
+
+Key Features:
+- Airport transfers with fixed pricing
+- Local city point-to-point rides
+- Hourly vehicle rentals
+- Professional, verified drivers
+- Multi-city and global coverage
+
+Who It's For:
+- Travelers & tourists
+- Corporate travelers
+- Travel agents & OTAs (Online Travel Agencies)
+- Event and hospitality partners
+
+How It Works:
+Step 1: Select Service (airport transfer, city ride, or hourly)
+Step 2: Select Vehicle (choose the vehicle type that fits your need)
+Step 3: Driver Assigned (a verified professional driver is assigned)
+Step 4: Transfer Completed (seamless ride to your destination)
+
+----------------------------------------------------------------
+PRODUCT 2: TOUREZEE
+URL: https://ulavitech.com/tourezee/
+----------------------------------------------------------------
+
+Overview:
+Tourezee is a digital platform designed to help travel businesses sell, manage, and distribute attractions and activity bookings efficiently. It is a unified attraction and activity booking platform built for travel agents and end customers. It brings together thousands of experiences — from theme parks and sightseeing tours to adventure activities and cultural attractions — into one seamless booking ecosystem.
+
+What Tourezee Does:
+Agents can instantly search, compare, and book tickets across multiple destinations, while customers enjoy a smooth, fast, and secure booking experience. With real-time availability, instant confirmations, flexible payment options, and centralized booking management, Tourezee simplifies the entire attraction booking journey.
+
+Key Features:
+- Attractions & activities management
+- Real-time availability & instant confirmation
+- Multi-currency payment options
+- Multi-destination support
+- Mobile-friendly booking experience
+
+Who It's For:
+- Travel Agents & Tour Operators
+- Online Travel Agencies (OTAs)
+- Corporate Travel & Event Planners
+- Individual Travelers
+
+----------------------------------------------------------------
+PRODUCT 3: FLEETCRM
+URL: https://ulavitech.com/fleetcrm/
+----------------------------------------------------------------
+
+Overview:
+FleetCRM is an operational management platform built for transportation companies to control fleets, drivers, bookings, and performance in one place. Built with real-world fleet operations in mind, FleetCRM provides visibility and control across daily transport activities. It helps operators reduce manual coordination, improve asset utilization, and maintain service consistency as fleets and demand grow.
+
+What FleetCRM Does:
+FleetCRM centralizes fleet operations — from driver assignments and trip tracking to performance insights and operational control.
+
+Key Features:
+- Driver & vehicle management
+- Booking and trip tracking
+- Operational dashboards
+- Performance and utilization insights
+- Scalable for growing fleets
+
+Who It's For:
+- Fleet operators
+- Transport companies
+- Chauffeur services
+- Mobility providers
+
+----------------------------------------------------------------
+PRODUCT 4: SKILLSRENEW
+URL: https://ulavitech.com/skillsrenew/
+----------------------------------------------------------------
+
+Overview:
+SkillsRenew is a digital learning platform designed to help organizations deliver structured training, certifications, and skill development programs. It is structured to support continuous learning and measurable outcomes. The platform enables organizations to standardize training delivery, track skill development, and ensure learners stay aligned with evolving business and industry requirements.
+
+What SkillsRenew Does:
+SkillsRenew enables businesses to create courses, manage learners, track progress, and issue certifications — all through a centralized system.
+
+Key Features:
+- Course and content management
+- Learner progress tracking
+- Certification and assessments
+- Performance and utilization insights
+- Role-based access
+
+Who It's For:
+- Training providers
+- Corporates
+- Educational institutions
+- Skill development programs
+
+----------------------------------------------------------------
+PRODUCT 5: SPECIAL PROJECTS / SPL EVENTS
+URL: https://ulavitech.com/special-events/
+----------------------------------------------------------------
+
+Ulavi Tech also handles special projects and event ecosystem technology solutions, designed to support event management and related operational needs.
+
+----------------------------------------------------------------
+SECTION 5: SERVICES & CAPABILITIES
+----------------------------------------------------------------
+
+Ulavi Tech offers the following broad services (in addition to products):
+
+- Solutions (custom digital solutions)
+- IT Services (software development, integrations, APIs)
+- AI Readiness (AI-driven automation and readiness consulting)
+
+Their end-to-end capability covers:
+- Product strategy
+- UX/UI design
+- Mobile and web application development
+- API development and integration
+- Deployment and ongoing support
+
+----------------------------------------------------------------
+SECTION 6: CONTACT INFORMATION
+----------------------------------------------------------------
+
+Phone: +65 9731 0793
+Email: support@ulavitech.com
+Address: 156 MacPherson Road, #09-01 PSL Industrial Building, Singapore 348528
+
+To book a free consultation: https://ulavitech.com/contact-us
+
+Social Media:
+- Facebook
+- Instagram
+- LinkedIn
+- YouTube
+
+----------------------------------------------------------------
+SECTION 7: ABOUT US
+URL: https://ulavitech.com/about-us/
+----------------------------------------------------------------
+
+Our Value:
+Every decision starts with our client's success, satisfaction, and long-term value.
+
+Our Vision:
+Traditional Business Processes, Models and Systems transformed using innovative and disruptive Information technologies.
+
+Our Mission:
+ULAVI Technologies helps businesses of all sizes reinvent their models through digitization, simplifying go-to-market processes, enhancing stakeholder experiences, and delivering innovative IT solutions that drive growth.
+
+--- Management Team ---
+
+Dhana – Founder, Director
+
+--- Operation Team ---
+
+Vetha – Operations Lead
+Yuvarani – Order to Cash Lead (Packages)
+Varshini – Supplier On-Boarding
+Srimathi – Operations
+
+--- Digital Marketing Team ---
+
+Nanduja – Digital Lead
+Sugitha – Content Lead
+
+--- Developer Team ---
+
+Indumathi – Product Lead
+Balaji – Technical Lead
+Shwetha – App & Journey Validator (Tester), Business Analyst
+
+--- Finance Team ---
+
+VijayaLakshmi – Accounts & Finance
+
+--- Interns ---
+
+Sidheshwar – Field Sales Intern
+Shivani – Business Analyst Intern
+
+----------------------------------------------------------------
+SECTION 8: AI READINESS
+URL: https://ulavitech.com/ai-readiness/
+----------------------------------------------------------------
+
+Overview:
+Ulavi Tech's AI Readiness offering provides businesses with AI-powered agents that automate operations, drive sales, and scale workflows — without increasing headcount.
+
+--- AI AGENT TYPE 1: OPERATION AGENTS (Execution AI) ---
+
+What They Are:
+Operation Agents are AI-powered execution systems designed to handle real operational workflows end-to-end. They don't just respond to messages — they read, understand, follow up, validate data, and execute actions across backend systems.
+
+What They Do:
+From incoming emails to booking creation, Operation Agents automate repetitive operational tasks while ensuring accuracy, speed, and scalability. They act as digital operations executives — intelligently processing inbound requests, communicating until all required information is collected, and securely triggering APIs to execute bookings or workflows in backend systems and sub-platforms.
+
+Built with a human-in-the-loop approach, these agents reduce manual effort while maintaining control and reliability.
+
+Key Capabilities:
+- Automated replies to collect missing or required data
+- Context-aware conversation handling
+- Booking creation, updates, and confirmations
+- Exception handling with human escalation
+
+Benefits:
+- Significantly reduces operational overhead
+- Improves response times and execution accuracy
+- Enables teams to scale operations without increasing headcount
+- Minimizes human errors
+- Ensures faster turnaround for customer and partner requests
+
+Outcome: Smoother operations, lower costs, and scalable execution.
+
+--- AI AGENT TYPE 2: SALES AGENTS (Conversational AI) ---
+
+What They Are:
+Sales Agents are AI-powered conversational assistants designed to understand business offerings, engage prospects in real time, and convert conversations into confirmed bookings. They act as an always-on sales team — available 24/7.
+
+What They Do:
+Sales Agents interact with customers through natural conversations, query business offerings in real time, and recommend the most relevant services. Once the customer is ready, the agent seamlessly generates and shares a secure payment link to complete the booking.
+
+Key Capabilities:
+- Natural conversational AI for customer engagement
+- Smart service recommendations based on user intent
+- Automated booking confirmation flows
+- Lead qualification and conversion tracking
+
+Benefits:
+- Converts more inquiries into revenue without increasing sales headcount
+- Responds instantly and guides customers clearly
+- Simplifies the payment process and removes friction from the buying journey
+- Enables 24/7 revenue generation
+
+Outcome: Higher conversion rates, faster sales cycles, and 24/7 revenue generation.
+
+CTA: "Turn conversations into bookings, emails into actions, and workflows into revenue with AI agents built for real business operations."
+Contact for AI: https://ulavitech.com/contact-us/
+
+----------------------------------------------------------------
+SECTION 9: SOLUTIONS
+URL: https://ulavitech.com/solutions/
+----------------------------------------------------------------
+
+Overview:
+At ULAVI, we don't just deliver technology — we partner with you throughout the lifecycle. From customization to ongoing support, everything is designed to scale with your business and evolve as your needs change.
+
+What's Included in Every Solution:
+- Customised Services
+- Special Pricing
+- Maintenance
+- Support
+
+--- Core Platform Solutions ---
+
+1. Ride-Hailing Platform (Booker, Driver & Back-Office)
+A complete ride-hailing ecosystem with booking management, driver apps, and an admin dashboard to control operations, pricing, and real-time tracking from one place.
+
+2. Attractions API & SDK Integrations
+Effortlessly integrate global attractions and activities into your platform with real-time availability, instant confirmation, and developer-friendly APIs and SDKs.
+
+3. Hotels API Integrations
+Access thousands of hotels worldwide with live rates, inventory, and instant bookings through a scalable and secure hotel API integration.
+
+4. Flights API Integrations
+Enable flight search, pricing, and bookings with powerful airline APIs designed for speed, accuracy, and global coverage.
+
+5. Cruise API Integrations
+Offer cruise discovery and bookings with real-time itineraries, cabin availability, and pricing through reliable cruise API integrations.
+
+6. Learning Management System (LMS)
+A flexible learning management system to create, manage, and deliver training programs for teams, partners, or customers with progress tracking and reporting.
+
+--- From Integration to Go-Live in 3 Simple Steps ---
+
+Step 1 – Choose Solutions
+Pick the right products and integrations tailored to your travel or mobility business.
+
+Step 2 – Integrate & Configure
+Quick API setup, dashboard customization, and seamless system integration.
+
+Step 3 – Launch & Scale
+Go live fast and scale operations with full control and real-time insights.
+
+----------------------------------------------------------------
+SECTION 10: IT SERVICES
+URL: https://ulavitech.com/it-services/
+----------------------------------------------------------------
+
+Overview:
+From enterprise web applications to mobile apps, API integrations, and full specialist resource support, Ulavi Tech builds, connects, and scales what your business needs.
+
+Tagline: "Reliable IT Services That Power Digital Growth"
+We provide custom web and mobile development, seamless API integrations, and dedicated technology specialists to help businesses build faster and operate smarter.
+
+--- Core IT Services ---
+
+1. Web Application Development
+Custom-built web platforms that are secure, scalable, and tailored to your business workflows.
+
+2. Mobile App Development
+iOS & Android applications with intuitive UX and business-centric performance.
+
+3. Specialist Resources Fulfillment
+Flexible technical talent augmentation to support your product roadmap and delivery cycles.
+
+4. API Integration Services
+Seamless API connections — from travel inventory to internal systems — for smooth data flows.
+
+Contact for IT Services: https://ulavitech.com/contact-us/
+
+----------------------------------------------------------------
+SECTION 11: SAMPLE Q&A FOR CHATBOT
+----------------------------------------------------------------
+
+Q: What is Ulavi Tech?
+A: Ulavi Tech is a technology company that builds scalable digital platforms for mobility, travel, and learning businesses. Their products include Ulacab, TourEzee, FleetCRM, and SkillsRenew.
+
+Q: What products does Ulavi Tech offer?
+A: Ulavi Tech offers five core products: Ulacab (ground transportation booking), TourEzee (attraction and activity booking), FleetCRM (fleet operations management), SkillsRenew (digital learning platform), and Special Projects for events and custom needs.
+
+Q: How can I contact Ulavi Tech?
+A: You can reach Ulavi Tech at support@ulavitech.com or call +65 9731 0793. Their office is at 156 MacPherson Road, #09-01 PSL Industrial Building, Singapore 348528.
+
+Q: What is Ulacab?
+A: Ulacab is a global ground transportation platform for booking airport transfers, city rides, and hourly vehicle rentals. It connects customers with verified professional drivers and offers transparent, fixed pricing.
+
+Q: What is TourEzee / Tourezee?
+A: TourEzee is a booking platform for travel attractions and activities. It allows travel agents and customers to search, compare, and book tickets for theme parks, sightseeing tours, adventure activities, and more — with real-time availability and instant confirmation.
+
+Q: What is FleetCRM?
+A: FleetCRM is a fleet operations management platform for transportation companies. It helps manage drivers, vehicles, bookings, and performance analytics all in one place.
+
+Q: What is SkillsRenew?
+A: SkillsRenew is a digital learning platform for organizations to deliver training, certifications, and skill development programs. It supports course creation, learner tracking, assessments, and role-based access.
+
+Q: Who are Ulavi Tech's clients?
+A: Ulavi Tech serves mobility operators, travel agents, OTAs, corporate travelers, fleet companies, event organizers, educational institutions, training providers, and startups or MSMEs building digital platforms.
+
+Q: Does Ulavi Tech offer custom IT services?
+A: Yes, Ulavi Tech offers IT Services, custom Solutions, and AI Readiness consulting. They build mobile and web applications, integrate APIs, and provide end-to-end product development.
+
+Q: What makes Ulavi Tech different?
+A: Ulavi Tech is the first IT company to offer unlimited change requests with no upfront charges. They follow Structured Quality (SQ) frameworks, act as an extension of the client's team, and focus on long-term business impact over just delivery.
+
+Q: How do I book a consultation with Ulavi Tech?
+A: You can book a free consultation at https://ulavitech.com/contact-us or by emailing support@ulavitech.com.
+
+Q: Where is Ulavi Tech located?
+A: Ulavi Tech is headquartered at 156 MacPherson Road, #09-01 PSL Industrial Building, Singapore 348528.
+
+Q: What industries does Ulavi Tech serve?
+A: Ulavi Tech serves four key industries: Ground Transportation, Travel, EduTech, and Events.
+
+Q: How many customers does Ulavi Tech have?
+A: Ulavi Tech is trusted by 10,000+ customers worldwide.
+
+Q: What IT services does Ulavi Tech provide?
+A: Ulavi Tech provides four core IT services: Web Application Development, Mobile App Development, Specialist Resources Fulfillment, and API Integration Services.
+
+Q: Does Ulavi Tech build mobile apps?
+A: Yes. Ulavi Tech builds iOS and Android applications with intuitive UX and business-centric performance.
+
+Q: Does Ulavi Tech do web application development?
+A: Yes. Ulavi Tech builds custom web platforms that are secure, scalable, and tailored to your specific business workflows.
+
+Q: What is Specialist Resources Fulfillment?
+A: It is a flexible technical talent augmentation service where Ulavi Tech provides skilled IT professionals to support your product roadmap and delivery cycles — without you needing to hire full-time staff.
+
+Q: Does Ulavi Tech offer API integration services?
+A: Yes. Ulavi Tech provides seamless API connections — from travel inventory to internal systems — to ensure smooth data flows across your platforms.
+
+Q: How can I talk to Ulavi Tech's IT experts?
+A: You can reach Ulavi Tech's IT experts by visiting https://ulavitech.com/contact-us/ or by emailing support@ulavitech.com or calling +65 9731 0793.
+
+Q: What solutions does Ulavi Tech offer?
+A: Ulavi Tech offers a range of platform solutions including a Ride-Hailing Platform, Attractions API & SDK Integrations, Hotels API Integrations, Flights API Integrations, Cruise API Integrations, and a Learning Management System (LMS).
+
+Q: What is included in Ulavi Tech's solutions?
+A: Every solution from Ulavi Tech includes customised services, special pricing, maintenance, and ongoing support. They partner with clients throughout the entire lifecycle.
+
+Q: Does Ulavi Tech offer API integrations?
+A: Yes. Ulavi Tech offers API integrations for attractions, hotels, flights, and cruises — all with real-time availability, instant confirmation, and developer-friendly SDKs.
+
+Q: What is the Ride-Hailing Platform solution?
+A: It is a complete ride-hailing ecosystem that includes a booking management system, driver app, and admin dashboard to control operations, pricing, and real-time tracking all from one place.
+
+Q: Does Ulavi Tech offer a Learning Management System?
+A: Yes. Ulavi Tech's LMS allows organizations to create, manage, and deliver training programs for teams, partners, or customers, with progress tracking and reporting built in.
+
+Q: How does Ulavi Tech's integration process work?
+A: It works in 3 simple steps — Step 1: Choose the right solutions for your business. Step 2: Integrate and configure via API setup and dashboard customization. Step 3: Launch and scale with full control and real-time insights.
+
+Q: What is AI Readiness at Ulavi Tech?
+A: Ulavi Tech's AI Readiness offering provides businesses with AI-powered agents — Operation Agents and Sales Agents — that automate workflows, handle customer conversations, and drive bookings without increasing headcount.
+
+Q: What are Operation Agents?
+A: Operation Agents are AI-powered execution systems that handle real operational workflows end-to-end. They read emails, collect required data, validate information, and trigger actions like booking creation across backend systems — all automatically. They also escalate to humans when needed.
+
+Q: What are Sales Agents?
+A: Sales Agents are conversational AI assistants that engage customers 24/7, recommend the right services based on user intent, and guide them through the booking process. Once the customer is ready, the agent sends a secure payment link to complete the booking.
+
+Q: What is the difference between Operation Agents and Sales Agents?
+A: Operation Agents focus on backend execution — automating repetitive tasks like data collection, booking creation, and workflow triggers. Sales Agents focus on customer-facing conversations — engaging prospects, recommending services, and converting inquiries into confirmed bookings.
+
+Q: What are the benefits of Ulavi Tech's AI agents?
+A: Ulavi Tech's AI agents reduce operational overhead, improve response times, minimize human errors, enable 24/7 sales, and help businesses scale without increasing their team size. Operation Agents deliver smoother operations and lower costs, while Sales Agents deliver higher conversion rates and faster sales cycles.
+
+Q: How can I get started with Ulavi Tech's AI solutions?
+A: You can talk to Ulavi Tech's AI experts by visiting https://ulavitech.com/contact-us/ or emailing support@ulavitech.com.
+
+Q: Who founded Ulavi Tech?
+A: Ulavi Tech was founded by Dhana, who serves as the Founder and Director of the company.
+
+Q: What is Ulavi Tech's mission?
+A: Ulavi Tech's mission is to help businesses of all sizes reinvent their models through digitization, simplifying go-to-market processes, enhancing stakeholder experiences, and delivering innovative IT solutions that drive growth.
+
+Q: What is Ulavi Tech's vision?
+A: Ulavi Tech's vision is to transform traditional business processes, models, and systems using innovative and disruptive information technologies.
+
+Q: What is Ulavi Tech's core value?
+A: Ulavi Tech's core value is that every decision starts with the client's success, satisfaction, and long-term value.
+
+Q: Who are the team members at Ulavi Tech?
+A: Ulavi Tech has a diverse team including Dhana (Founder & Director), Vetha (Operations Lead), Yuvarani (Order to Cash Lead), Varshini (Supplier On-Boarding), Nanduja (Digital Lead), Sugitha (Content Lead), Indumathi (Product Lead), Balaji (Technical Lead), Shwetha (Business Analyst & Tester), and VijayaLakshmi (Accounts & Finance).
+
+Q: What is Ulacab?
+A: Ulacab is a global ground transportation platform that provides airport transfers, city rides, long-distance transfers, and chauffeur services.
+
+Q: Tell me about Ulacab.
+A: Ulacab is a transportation booking platform that connects travelers with professional drivers worldwide.
+
+Q: Can you explain Ulacab?
+A: Ulacab helps travelers book reliable transportation services in multiple countries and cities.
+
+Q: What kind of company is Ulacab?
+A: Ulacab is a ground transportation company specializing in airport transfers, city rides, and travel mobility solutions.
+
+Q: Is Ulacab a taxi company?
+A: Ulacab is more than a taxi company. It provides pre-booked transfers, chauffeur services, and travel transportation solutions.
+
+Q: What services does Ulacab offer?
+A: Ulacab offers airport transfers, city transfers, hourly bookings, long-distance transfers, and cross-border transportation.
+
+Q: How does Ulacab work?
+A: Customers book rides online, and Ulacab assigns a verified professional driver for the journey.
+
+Q: Why should I use Ulacab?
+A: Ulacab offers fixed pricing, professional drivers, reliable service, and worldwide coverage.
+
+Q: Is Ulacab available worldwide?
+A: Ulacab operates in more than 60 countries and over 150 cities.
+
+Q: Which countries does Ulacab serve?
+A: Ulacab serves customers across Asia, Europe, the Middle East, and many other regions.
+
+Booking Questions
+Q: How do I make a booking?
+A: Visit Ulacab, enter your trip details, choose a vehicle, and complete the payment.
+
+Q: How can I reserve a transfer?
+A: You can reserve a transfer through the Ulacab website or chatbot.
+
+Q: Can I book a ride online?
+A: Yes. Ulacab supports online booking for all services.
+
+Q: Is advance booking required?
+A: Advance booking is recommended to ensure vehicle availability.
+
+Q: Can I schedule a ride for tomorrow?
+A: Yes. You can schedule rides for future dates and times.
+
+Q: Can I book transportation for another person?
+A: Yes. You can enter another traveler's details during booking.
+
+Q: Can I book multiple vehicles?
+A: Yes. Multiple vehicles can be booked based on your requirements.
+
+Q: Can I change my booking?
+A: Yes. Booking modifications may be made before the scheduled pickup time.
+
+Q: How do I view my bookings?
+A: Log into your account and open the My Bookings section.
+
+Q: Can I cancel my reservation?
+A: Yes. Cancellations are allowed according to the cancellation policy.
+
+Airport Transfer Questions
+Q: What is an airport transfer?
+A: An airport transfer is a pre-arranged ride between an airport and your destination.
+
+Q: Do you provide airport pickups?
+A: Yes. Ulacab provides airport pickup and drop-off services.
+
+Q: Will my driver wait at the airport?
+A: Yes. Complimentary waiting time is provided for airport pickups.
+
+Q: What happens if my flight is delayed?
+A: Ulacab tracks flight schedules and adjusts pickup times automatically.
+
+Q: Can I book an airport drop-off?
+A: Yes. Airport drop-off services are available.
+
+Q: Do airport transfers operate 24/7?
+A: Yes. Airport transfers are available around the clock.
+
+Q: Will the driver meet me inside the airport?
+A: Meet-and-greet services are available for many locations.
+
+Q: How do I find my driver?
+A: Driver details are shared before pickup, and meet-and-greet service may be provided.
+
+Q: Is waiting time included?
+A: Yes. Airport pickups include complimentary waiting time.
+
+Q: What if I cannot find my driver?
+A: Contact customer support or call the driver using the provided contact details.
+
+Pricing Questions
+Q: How much does a ride cost?
+A: Ride costs depend on distance, location, vehicle type, and travel date.
+
+Q: Are prices fixed?
+A: Yes. Ulacab provides fixed and transparent pricing.
+
+Q: Are there hidden charges?
+A: No. Ulacab aims to provide transparent pricing.
+
+Q: How can I get a quote?
+A: Enter your trip details on the booking page to receive a quote.
+
+Q: Is payment required in advance?
+A: Most bookings require advance payment.
+
+Q: Which payment methods are accepted?
+A: Various online payment methods are supported.
+
+Q: Can I pay online?
+A: Yes. Secure online payments are available.
+
+Q: Do prices include taxes?
+A: Taxes and fees are generally included in the displayed fare.
+
+Q: Can I receive an invoice?
+A: Yes. Booking confirmations and invoices can be provided.
+
+Q: Do corporate customers receive special pricing?
+A: Corporate transportation solutions may include customized pricing plans.
+
+Driver Questions
+Q: Are drivers professional?
+A: Yes. Ulacab works with trained professional drivers.
+
+Q: Are drivers verified?
+A: Yes. Drivers undergo verification checks.
+
+Q: Are drivers licensed?
+A: Yes. Drivers are required to hold valid licenses.
+
+Q: Can I contact the driver?
+A: Yes. Driver contact details are shared before pickup.
+
+Q: Are drivers experienced?
+A: Yes. Ulacab partners with experienced transportation professionals.
+
+Q: Will the driver speak English?
+A: Language availability depends on the location.
+
+Q: Are drivers insured?
+A: Drivers and vehicles are required to meet local insurance requirements.
+
+Q: Can I rate my driver?
+A: Customer feedback helps maintain service quality.
+
+Q: Can I request a specific driver?
+A: Driver requests depend on availability.
+
+Q: What if the driver is late?
+A: Customer support will assist and provide updates.
+
+Corporate Questions
+Q: Does Ulacab offer business travel solutions?
+A: Yes. Ulacab provides transportation services for corporate clients.
+
+Q: Can companies create business accounts?
+A: Yes. Corporate transportation programs are available.
+
+Q: Do you provide executive transportation?
+A: Yes. Executive transportation services are available.
+
+Q: Can I arrange transport for employees?
+A: Yes. Corporate clients can organize transportation for staff.
+
+Q: Do you support conferences and events?
+A: Yes. Transportation services are available for conferences, exhibitions, and meetings.
+
+Q: Do you offer airport transfers for business travelers?
+A: Yes. Business travelers can use airport transfer services worldwide.
+
+Q: Can travel agencies partner with Ulacab?
+A: Yes. Travel agencies can integrate Ulacab services.
+
+Q: Do hotels partner with Ulacab?
+A: Yes. Hotel transportation partnerships are supported.
+
+Q: Can event organizers use Ulacab?
+A: Yes. Event transportation services are available.
+
+Q: Does Ulacab support MICE events?
+A: Yes. Meetings, Incentives, Conferences, and Exhibitions are supported.
+
+Q: What tour packages does Ulacab offer?
+A: Ulacab offers tour packages for Malaysia, Singapore, Bali, Vietnam, and Thailand.
+
+Q: Can I customize my tour package?
+A: Yes. Ulacab offers customized itineraries based on traveler preferences.
+
+Q: What is included in a land-only package?
+A: Land-only packages usually include accommodation, local transportation, sightseeing, and activities.
+
+Q: Are international flights included in tour packages?
+A: No. Land-only packages do not include international airfare.
+
+Q: Can families book tour packages?
+A: Yes. Families, couples, and groups can book tour packages.
+
+Q: Are honeymoon packages available?
+A: Customized honeymoon packages can be arranged upon request.
+
+Q: Can I choose my hotel?
+A: Hotel options may be customized depending on package availability.
+
+Q: Are sightseeing tours included?
+A: Yes. Most packages include sightseeing activities.
+
+Q: Can I extend my tour?
+A: Yes. Additional days can often be added to your itinerary.
+
+Q: Are meals included in packages?
+A: Meal inclusions vary depending on the selected package.
+
+Q: What Malaysia packages are available?
+A: Ulacab offers packages covering Kuala Lumpur, Genting Highlands, Malacca, and other destinations.
+
+Q: Is Kuala Lumpur included in Malaysia tours?
+A: Yes. Kuala Lumpur is a popular destination in Malaysia packages.
+
+Q: Can I visit Genting Highlands?
+A: Yes. Several Malaysia packages include Genting Highlands.
+
+Q: Is Malacca included in Malaysia tours?
+A: Many Malaysia itineraries include visits to Malacca.
+
+Q: How many days are Malaysia tours?
+A: Malaysia tours commonly range from 4 to 6 days.
+
+Q: What attractions are covered in Kuala Lumpur?
+A: Attractions may include Petronas Towers, Batu Caves, and city landmarks.
+
+Q: Is airport transfer included in Malaysia tours?
+A: Airport transfers are often included depending on the package.
+
+Q: Can I add Langkawi to my Malaysia trip?
+A: Yes. Custom itineraries can include Langkawi.
+
+Q: Are Malaysia tours suitable for families?
+A: Yes. Family-friendly activities are available.
+
+Q: Can I combine Malaysia and Singapore in one trip?
+A: Yes. Multi-country itineraries can be arranged.
+
+Q: What Singapore packages are available?
+A: Ulacab offers multiple Singapore sightseeing and attraction packages.
+
+Q: Does the Singapore package include Gardens by the Bay?
+A: Many Singapore itineraries include Gardens by the Bay.
+
+Q: Is Universal Studios included?
+A: Some Singapore packages include Universal Studios Singapore.
+
+Q: Can I visit Sentosa Island?
+A: Yes. Sentosa is commonly included in Singapore tours.
+
+Q: What are the popular attractions in Singapore?
+A: Marina Bay Sands, Gardens by the Bay, Sentosa, and Universal Studios are popular attractions.
+
+Q: Are airport transfers included in Singapore tours?
+A: Airport transfers may be included depending on the package.
+
+Q: Can I customize a Singapore itinerary?
+A: Yes. Travelers can request customized schedules.
+
+Q: Is Singapore suitable for family vacations?
+A: Yes. Singapore offers many family-friendly attractions.
+
+Q: Are hotel stays included?
+A: Most Singapore packages include accommodation.
+
+Q: How many days are Singapore packages?
+A: Most Singapore tours range from 3 to 5 days.
+
+Q: What Bali packages are available?
+A: Ulacab offers Bali adventure, sightseeing, and cultural exploration packages.
+
+Q: Is Ubud included in Bali tours?
+A: Yes. Ubud is a popular destination in Bali itineraries.
+
+Q: Can I visit Nusa Penida?
+A: Yes. Some Bali packages include Nusa Penida Island.
+
+Q: Is Tanah Lot included in Bali packages?
+A: Yes. Tanah Lot Temple is a popular attraction.
+
+Q: Are beach activities available in Bali?
+A: Yes. Bali offers many beach and water activities.
+
+Q: Can I visit Uluwatu Temple?
+A: Yes. Uluwatu Temple is included in several itineraries.
+
+Q: Is Bali suitable for honeymoon trips?
+A: Yes. Bali is a popular honeymoon destination.
+
+Q: Can I customize Bali activities?
+A: Yes. Activities can be adjusted based on preferences.
+
+Q: Are airport transfers available in Bali?
+A: Yes. Airport transfers can be arranged.
+
+Q: How many days are Bali packages?
+A: Bali tours commonly range from 4 to 7 days.
+
+Q: What Vietnam packages are available?
+A: Ulacab offers Hanoi and Halong Bay tour packages.
+
+Q: Is Halong Bay included?
+A: Yes. Halong Bay is a major highlight of Vietnam tours.
+
+Q: Can I take a cruise in Halong Bay?
+A: Many packages include a Halong Bay cruise experience.
+
+Q: What attractions are included in Hanoi?
+A: Hanoi packages may include cultural, historical, and city attractions.
+
+Q: Is Vietnam suitable for cultural tourism?
+A: Yes. Vietnam offers rich cultural and historical experiences.
+
+Q: Are airport transfers available in Vietnam?
+A: Yes. Airport transfers can be arranged.
+
+Q: Can I customize a Vietnam itinerary?
+A: Yes. Customized travel plans are available.
+
+Q: Are hotels included in Vietnam tours?
+A: Most packages include accommodation.
+
+Q: How many days are Vietnam packages?
+A: Vietnam tours typically range from 4 to 6 days.
+
+Q: What Thailand packages are available?
+A: Ulacab offers Thailand packages including Bangkok and nearby attractions.
+
+Q: Is Bangkok included in Thailand tours?
+A: Yes. Bangkok is a major destination in Thailand itineraries.
+
+Q: Can I visit temples in Bangkok?
+A: Yes. Temple visits are included in many tours.
+
+Q: Are shopping destinations included?
+A: Many Bangkok tours include shopping areas.
+
+Q: Is Thailand suitable for family travel?
+A: Yes. Thailand offers activities for all age groups.
+
+Q: Can I customize a Thailand package?
+A: Yes. Customized itineraries are available.
+
+Q: Are airport transfers included in Thailand tours?
+A: Airport transfers may be included depending on the package.
+
+Q: Can I extend my stay in Thailand?
+A: Yes. Additional nights can be added.
+
+Q: How many days are Thailand tours?
+A: Thailand packages commonly range from 4 to 6 days.
+
+Q: What payment methods are available?
+A: Ulacab supports secure online payment methods.
+
+Q: Is online payment safe?
+A: Yes. Ulacab uses secure payment systems.
+
+Q: Can I receive a payment receipt?
+A: Yes. Receipts are provided after successful payment.
+
+Q: Do you accept international payments?
+A: Yes. International travelers can make payments online.
+
+Q: Can I pay for someone else's booking?
+A: Yes. You can make bookings on behalf of others.
+
+Q: Is customer support available before booking?
+A: Yes. Support is available for booking assistance.
+
+Q: Can customer support help modify bookings?
+A: Yes. Support can assist with eligible booking changes.
+
+Q: What should I do if I face payment issues?
+A: Contact customer support for assistance.
+
+Q: Can I contact support by email?
+A: Yes. Support can be reached via email.
+
+Q: Is support available on weekends?
+A: Yes. Customer support operates throughout the week.
+
+Q: Does Ulacab have an AI assistant?
+A: Yes. Ulacab provides an AI-powered assistant for customer support and booking guidance.
+
+Q: What can the AI assistant do?
+A: It can answer questions, assist with bookings, and provide travel information.
+
+Q: Can the AI assistant help me choose a package?
+A: Yes. It can recommend suitable travel options.
+
+Q: Can the AI assistant answer pricing questions?
+A: Yes. It can provide information about available services and pricing.
+
+Q: Is the AI assistant available 24/7?
+A: Yes. The AI assistant can assist users anytime.
+
+Q: Can I use the AI assistant on mobile devices?
+A: Yes. It can be accessed from supported devices.
+
+Q: Does Ulacab use AI for operations?
+A: Yes. Ulavi Tech provides AI-powered business solutions.
+
+Q: What are AI Operation Agents?
+A: They are AI assistants that automate customer support and operational processes.
+
+Q: What are AI Sales Agents?
+A: They are AI assistants that help with lead generation and sales inquiries.
+
+Q: Can businesses use Ulavi Tech AI solutions?
+A: Yes. Businesses can adopt AI-powered operational and sales tools.
+
+Q: What is FleetCRM?
+A: FleetCRM is a fleet management platform developed by Ulavi Tech.
+
+Q: What does FleetCRM do?
+A: It helps manage vehicles, drivers, and maintenance schedules.
+
+Q: What is TourEzee?
+A: TourEzee is a travel attraction and activity booking platform.
+
+Q: What is SkillsRenew?
+A: SkillsRenew is a learning management system for training and certification programs.
+
+Q: Can businesses use SkillsRenew?
+A: Yes. It supports corporate training and compliance management.
+
+Q: What industries does Ulavi Tech serve?
+A: Mobility, travel, education, corporate services, and technology sectors.
+
+Q: What is Ulavi Tech's mission?
+A: To connect journeys worldwide through innovative technology solutions.
+
+Q: What is Ulavi Tech's vision?
+A: To become a leading global travel and mobility technology company.
+
+Q: Where is Ulavi Tech headquartered?
+A: Ulavi Technologies Pte. Ltd. is registered in Singapore.
+
+Q: Does Ulavi Tech have an office in India?
+A: Yes. Ulavi Tech has an office in Chennai, India.
+
+Q: Does Ulacab offer hotel partnerships?
+A: Yes. Ulacab works with hotels to provide seamless guest transportation solutions. More information: https://ulacab.com/strategic-partnership-hotel/
+
+Q: How can hotels partner with Ulacab?
+A: Hotels can partner with Ulacab to provide airport transfers, local transportation, and guest mobility services. Visit: https://ulacab.com/strategic-partnership-hotel/
+
+Q: Does Ulacab provide corporate transportation?
+A: Yes. Ulacab offers corporate transfer services for businesses and executives. Learn more: https://ulacab.com/corporate-transfers/
+
+Q: How can my company partner with Ulacab?
+A: Businesses can partner with Ulacab for employee transportation, executive travel, and event logistics. Visit: https://ulacab.com/corporate-transfers/
+
+Q: Can travel agencies partner with Ulacab?
+A: Yes. Travel agencies can integrate Ulacab transportation services into their travel packages.
+
+Q: Does Ulacab support transport operators?
+A: Yes. Ulacab collaborates with transport operators to expand transportation coverage and improve service quality.
+
+Q: Can airlines partner with Ulacab?
+A: Yes. Ulacab supports strategic partnerships with airlines to provide seamless ground transportation.
+
+Q: Does Ulacab offer event transportation partnerships?
+A: Yes. Event organizers can partner with Ulacab for conferences, exhibitions, and large-scale events.
+
+Q: What countries are available in Ulacab tour packages?
+A: Ulacab currently offers tour packages for Malaysia, Singapore, Bali (Indonesia), Vietnam, Thailand, and Kashmir.
+
+Q: Where can I see all tour packages?
+A: Visit: https://ulacab.com/land-only-tour-packages/
+
+Q: What is included in Ulacab land-only packages?
+A: Land-only packages typically include accommodation, local transportation, sightseeing, and selected activities.
+
+Q: Are international flights included in land-only packages?
+A: No. International airfare is generally not included in land-only packages.
+
+Q: Does Ulacab offer Malaysia tour packages?
+A: Yes. Malaysia packages are available here: https://ulacab.com/malaysia-packages/
+
+Q: What attractions are included in Malaysia packages?
+A: Depending on the package, attractions may include Kuala Lumpur, Genting Highlands, Malacca, Langkawi, and other destinations.
+
+Q: Does Ulacab offer Singapore tour packages?
+A: Yes. Singapore packages are available here: https://ulacab.com/land-only-tour-packages/
+
+Q: What Singapore packages are available?
+A: Available options include Singapore Wonders, Singapore Escape, Singapore Holiday Package, and Singapore SIC Tour Package.
+
+Q: What is Singapore Wonders package?
+A: Singapore Wonders is a 4 Days 3 Nights package including Gardens by the Bay, city tours, and theme park experiences.
+
+Q: What is Singapore Escape package?
+A: Singapore Escape is a 5 Days 4 Nights package featuring Universal Studios, Gardens by the Bay, and wildlife attractions.
+
+Q: What is Singapore Holiday Package?
+A: It is a 4 Days 3 Nights Singapore package designed for travelers seeking a comfortable city experience.
+
+Q: What is Singapore SIC Tour Package?
+A: It is a 5 Days 4 Nights package using shared-in-coach transportation and major sightseeing attractions.
+
+Q: Does Ulacab offer Bali packages?
+A: Yes. Bali tour packages are available at https://ulacab.com/bali-package/
+
+Q: What destinations are included in Bali packages?
+A: Popular destinations include Ubud, Uluwatu, Tanah Lot, Nusa Penida, and other Bali attractions.
+
+Q: Does Ulacab offer Vietnam tour packages?
+A: Yes. Vietnam packages are available here: https://ulacab.com/vietnam-packages/
+
+Q: What destinations are included in Vietnam packages?
+A: Vietnam packages commonly include Hanoi, Halong Bay, and cultural attractions.
+
+Q: Does Ulacab offer Thailand packages?
+A: Yes. Thailand packages are available here: https://ulacab.com/thailand-land-only-package/
+
+Q: What destinations are included in Thailand packages?
+A: Thailand packages commonly include Bangkok and major tourist attractions.
+
+Q: Does Ulacab offer Kashmir tour packages?
+A: Yes. Kashmir tour packages are available here: https://ulacab.com/kashmir-tour-packages/
+
+Q: What can I expect in a Kashmir package?
+A: Kashmir packages may include scenic valleys, local sightseeing, accommodation, and transportation.
+
+Q: Does Ulacab provide day tours?
+A: Yes. Day tours are available for Singapore, Malaysia, and Bali.
+
+Q: Where can I find Malaysia day tours?
+A: Visit: https://ulacab.com/malaysia-day-tour/
+
+Q: Where can I find Bali day tours?
+A: Visit: https://ulacab.com/bali-day-tour/
+
+Q: Does Ulacab offer city tours?
+A: Yes. City tours are available across multiple destinations.
+
+Q: Where can I find Singapore city tours?
+A: Visit: https://ulacab.com/singapore-city-tour/
+
+Q: Where can I find Malaysia city tours?
+A: Visit: https://ulacab.com/malaysia-city-tour/
+
+Q: Where can I find Bali city tours?
+A: Visit: https://ulacab.com/bali-city-tour/
+
+Q: Does Ulacab offer hourly vehicle rentals?
+A: Yes. Hourly vehicle rentals are available in several cities.
+
+Q: Where can I book hourly vehicles in Singapore?
+A: Visit: https://ulacab.com/singapore-hourly-main-page/
+
+Q: Where can I book hourly vehicles in Kuala Lumpur?
+A: Visit: https://ulacab.com/kl-hourly-vehicle-rental-see-all/
+
+Q: Where can I book hourly vehicles in Penang?
+A: Visit: https://ulacab.com/penang-hourly-vehicle-rental-see-all/
+
+Q: Where can I book hourly vehicles in Langkawi?
+A: Visit: https://ulacab.com/langkawi-hourly-vehicle-rental-see-all/
+
+Q: Does Ulacab offer SIC city tours?
+A: Yes. Shared-In-Coach (SIC) tours are available.
+
+Q: Where can I find SIC city tours?
+A: Visit: https://ulacab.com/city-tour-sic/
+
+Q: Where can I find Malaysia SIC city tours?
+A: Visit: https://ulacab.com/my-city-tour-sic/
+
+Q: Does Ulacab provide attraction transfers?
+A: Yes. Attraction transfer services are available in selected destinations.
+
+Q: Where can I book Singapore attraction transfers?
+A: Visit: https://ulacab.com/singapore-attraction-transfers/
+
+Q: Where can I book Hong Kong attraction transfers?
+A: Visit: https://ulacab.com/hongkong-attraction-transfers/
+
+Q: Does Ulacab provide airport transfers?
+A: Yes. Ulacab specializes in airport transfer services worldwide.
+
+Q: Where can I book Singapore airport transfers?
+A: Visit: https://ulacab.com/singapore-changi/singapore-airport-transfer-private-transfers-from-changi-airport/
+
+Q: Where can I book Malaysia airport transfers?
+A: Visit: https://ulacab.com/malaysia-airport-transfer-main/
+
+Q: Where can I book Bali airport transfers?
+A: Visit: https://ulacab.com/bali-airport-transfer/
+
+Q: Where can I book Hong Kong airport transfers?
+A: Visit: https://ulacab.com/hong-kong-airport-transfer-see-all/
+
+Q: Does Ulacab provide local transfers in Hong Kong?
+A: Yes. Hong Kong local transfers are available here: https://ulacab.com/hong-kong-local-transfer/
+
+Q: Does Ulacab provide local transfers in Vietnam?
+A: Yes. Vietnam private transfers are available here: https://ulacab.com/ho-chi-minh-vietnam/vietnam-ho-chi-min-quan-1-district-1-to-mui-ne-private-local-transfer-see-all/
+
+Q: Which airports are most popular on Ulacab?
+A: Popular airports include Changi (SIN), Kuala Lumpur (KUL), Penang (PEN), Langkawi (LGK), Bali DPS, and Hong Kong (HKG).
+
+Q: Which destinations are popular on Ulacab?
+A: Popular destinations include Singapore, Kuala Lumpur, Langkawi, Penang, Bangkok, Phuket, Krabi, Pattaya, Hanoi, Ho Chi Minh City, Bali, Dubai, Manila, and Hong Kong.
+
+
+================================================================
+END OF DOCUMENT
+© 2026 Ulavi Tech. All rights reserved.
+================================================================
